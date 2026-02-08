@@ -1,0 +1,90 @@
+2026-02-07 17:36:08,265 - __main__ - INFO - ============================================================
+2026-02-07 17:36:08,266 - __main__ - INFO - Intelligent Stock Recommendation System - Startup Check
+2026-02-07 17:36:08,266 - __main__ - INFO - ============================================================
+2026-02-07 17:36:08,266 - __main__ - INFO - Checking dependencies...
+2026-02-07 17:36:08,616 - __main__ - INFO -   OK - FastAPI
+2026-02-07 17:36:08,686 - __main__ - INFO -   OK - Uvicorn
+2026-02-07 17:36:08,847 - __main__ - INFO -   OK - SQLAlchemy
+2026-02-07 17:36:09,257 - __main__ - INFO -   OK - Pandas
+2026-02-07 17:36:09,653 - __main__ - INFO -   OK - Streamlit
+2026-02-07 17:36:10,300 - __main__ - INFO -   OK - AKShare
+2026-02-07 17:36:10,302 - __main__ - INFO -   OK - APScheduler
+2026-02-07 17:36:10,302 - __main__ - INFO - Checking database...
+2026-02-07 17:36:10,406 - src.data.database - INFO - 数据库引擎初始化成功
+2026-02-07 17:36:10,408 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 17:36:10,423 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 17:36:10,423 - __main__ - INFO -   OK - Database initialized successfully
+2026-02-07 17:36:10,423 - __main__ - INFO - Testing module imports...
+2026-02-07 17:36:10,423 - __main__ - INFO -   OK - Config module
+2026-02-07 17:36:10,423 - __main__ - INFO -   OK - Database module
+2026-02-07 17:36:10,423 - __main__ - INFO -   OK - Models module
+2026-02-07 17:36:10,432 - __main__ - WARNING -   WARNING - API module: unexpected indent (strategies.py, line 455)
+2026-02-07 17:36:10,432 - __main__ - INFO -   Result: 3/4 modules working
+2026-02-07 17:36:10,432 - __main__ - INFO - 
+2026-02-07 17:36:10,432 - __main__ - INFO - Check results summary:
+2026-02-07 17:36:10,432 - __main__ - INFO -   [PASS] Dependencies
+2026-02-07 17:36:10,432 - __main__ - INFO -   [PASS] Database
+2026-02-07 17:36:10,432 - __main__ - INFO -   [PASS] Modules
+2026-02-07 17:36:10,433 - __main__ - INFO - Total: 3/3 passed
+2026-02-07 17:36:10,433 - __main__ - INFO - ============================================================
+2026-02-07 17:36:10,433 - __main__ - INFO - System check completed!
+2026-02-07 17:36:10,433 - __main__ - INFO - ============================================================
+2026-02-07 17:36:10,433 - __main__ - INFO - 
+2026-02-07 17:36:10,433 - __main__ - INFO - Startup commands:
+2026-02-07 17:36:10,433 - __main__ - INFO -   1. API service:
+2026-02-07 17:36:10,433 - __main__ - INFO -      python -m uvicorn src.api.main:app --host 0.0.0.0 --port 8000
+2026-02-07 17:36:10,433 - __main__ - INFO -   2. Web interface:
+2026-02-07 17:36:10,433 - __main__ - INFO -      streamlit run src/ui/streamlit_app.py
+2026-02-07 17:36:10,433 - __main__ - INFO - 
+2026-02-07 17:36:10,433 - __main__ - INFO - Access URLs:
+2026-02-07 17:36:10,433 - __main__ - INFO -   - API service: http://localhost:8000
+2026-02-07 17:36:10,433 - __main__ - INFO -   - API docs: http://localhost:8000/docs
+2026-02-07 17:36:10,433 - __main__ - INFO -   - Web interface: http://localhost:8501
+2026-02-07 17:36:10,433 - __main__ - INFO - 
+2026-02-07 17:36:10,433 - __main__ - INFO - ============================================================
+2026-02-07 17:36:10,433 - __main__ - INFO - System is ready to start!
+2026-02-07 17:51:23,721 - __main__ - INFO - ============================================================
+2026-02-07 17:51:23,721 - __main__ - INFO - Intelligent Stock Recommendation System - Startup Check
+2026-02-07 17:51:23,721 - __main__ - INFO - ============================================================
+2026-02-07 17:51:23,721 - __main__ - INFO - Checking dependencies...
+2026-02-07 17:51:24,051 - __main__ - INFO -   OK - FastAPI
+2026-02-07 17:51:24,125 - __main__ - INFO -   OK - Uvicorn
+2026-02-07 17:51:24,280 - __main__ - INFO -   OK - SQLAlchemy
+2026-02-07 17:51:24,691 - __main__ - INFO -   OK - Pandas
+2026-02-07 17:51:25,050 - __main__ - INFO -   OK - Streamlit
+2026-02-07 17:51:25,640 - __main__ - INFO -   OK - AKShare
+2026-02-07 17:51:25,642 - __main__ - INFO -   OK - APScheduler
+2026-02-07 17:51:25,642 - __main__ - INFO - Checking database...
+2026-02-07 17:51:25,741 - src.data.database - INFO - 数据库引擎初始化成功
+2026-02-07 17:51:25,743 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 17:51:25,755 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 17:51:25,755 - __main__ - INFO -   OK - Database initialized successfully
+2026-02-07 17:51:25,756 - __main__ - INFO - Testing module imports...
+2026-02-07 17:51:25,756 - __main__ - INFO -   OK - Config module
+2026-02-07 17:51:25,756 - __main__ - INFO -   OK - Database module
+2026-02-07 17:51:25,756 - __main__ - INFO -   OK - Models module
+2026-02-07 17:51:25,763 - __main__ - WARNING -   WARNING - API module: unexpected indent (strategies.py, line 455)
+2026-02-07 17:51:25,764 - __main__ - INFO -   Result: 3/4 modules working
+2026-02-07 17:51:25,764 - __main__ - INFO - 
+2026-02-07 17:51:25,764 - __main__ - INFO - Check results summary:
+2026-02-07 17:51:25,764 - __main__ - INFO -   [PASS] Dependencies
+2026-02-07 17:51:25,764 - __main__ - INFO -   [PASS] Database
+2026-02-07 17:51:25,764 - __main__ - INFO -   [PASS] Modules
+2026-02-07 17:51:25,764 - __main__ - INFO - Total: 3/3 passed
+2026-02-07 17:51:25,764 - __main__ - INFO - ============================================================
+2026-02-07 17:51:25,764 - __main__ - INFO - System check completed!
+2026-02-07 17:51:25,764 - __main__ - INFO - ============================================================
+2026-02-07 17:51:25,764 - __main__ - INFO - 
+2026-02-07 17:51:25,764 - __main__ - INFO - Startup commands:
+2026-02-07 17:51:25,764 - __main__ - INFO -   1. API service:
+2026-02-07 17:51:25,765 - __main__ - INFO -      python -m uvicorn src.api.main:app --host 0.0.0.0 --port 8000
+2026-02-07 17:51:25,765 - __main__ - INFO -   2. Web interface:
+2026-02-07 17:51:25,765 - __main__ - INFO -      streamlit run src/ui/streamlit_app.py
+2026-02-07 17:51:25,765 - __main__ - INFO - 
+2026-02-07 17:51:25,765 - __main__ - INFO - Access URLs:
+2026-02-07 17:51:25,765 - __main__ - INFO -   - API service: http://localhost:8000
+2026-02-07 17:51:25,765 - __main__ - INFO -   - API docs: http://localhost:8000/docs
+2026-02-07 17:51:25,765 - __main__ - INFO -   - Web interface: http://localhost:8501
+2026-02-07 17:51:25,765 - __main__ - INFO - 
+2026-02-07 17:51:25,765 - __main__ - INFO - ============================================================
+2026-02-07 17:51:25,766 - __main__ - INFO - System is ready to start!

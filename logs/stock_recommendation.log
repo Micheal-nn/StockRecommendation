@@ -1,0 +1,492 @@
+2026-02-07 16:04:28,835 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-07 16:04:28,836 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 16:04:28,842 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 16:04:28,842 - src.api.main - INFO - 数据库初始化完成
+2026-02-07 16:04:28,843 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 16:04:28,843 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-07 16:04:28,843 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 16:04:28,843 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-07 16:04:28,843 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 16:04:28,843 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-07 16:04:28,844 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-07 16:04:28,845 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-07 16:04:28,845 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-07 16:04:28,845 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-07 16:04:28,845 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-07 16:04:28,845 - src.api.main - INFO - 任务调度器启动完成
+2026-02-07 18:31:24,800 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-07 18:31:24,801 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 18:31:24,805 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 18:31:24,805 - src.api.main - INFO - 数据库初始化完成
+2026-02-07 18:31:24,805 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 18:31:24,805 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-07 18:31:24,805 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 18:31:24,805 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-07 18:31:24,805 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 18:31:24,805 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-07 18:31:24,807 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-07 18:31:24,807 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-07 18:31:24,807 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-07 18:31:24,807 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-07 18:31:24,807 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-07 18:31:24,808 - src.api.main - INFO - 任务调度器启动完成
+2026-02-07 18:36:40,538 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-07 18:36:40,540 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 18:36:40,543 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 18:36:40,543 - src.api.main - INFO - 数据库初始化完成
+2026-02-07 18:36:40,543 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 18:36:40,543 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-07 18:36:40,544 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 18:36:40,544 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-07 18:36:40,544 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 18:36:40,544 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-07 18:36:40,545 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-07 18:36:40,546 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-07 18:36:40,546 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-07 18:36:40,546 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-07 18:36:40,546 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-07 18:36:40,546 - src.api.main - INFO - 任务调度器启动完成
+2026-02-07 18:37:49,704 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-07 18:37:49,704 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-07 18:37:49,705 - src.api.main - INFO - 系统已关闭
+2026-02-07 18:37:49,705 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-07 18:44:13,247 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-07 18:44:13,249 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 18:44:13,252 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 18:44:13,252 - src.api.main - INFO - 数据库初始化完成
+2026-02-07 18:44:13,252 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 18:44:13,253 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-07 18:44:13,253 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 18:44:13,253 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-07 18:44:13,253 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 18:44:13,253 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-07 18:44:13,254 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-07 18:44:13,255 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-07 18:44:13,255 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-07 18:44:13,255 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-07 18:44:13,255 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-07 18:44:13,255 - src.api.main - INFO - 任务调度器启动完成
+2026-02-07 19:03:28,145 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-07 19:03:28,146 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-07 19:03:28,146 - src.api.main - INFO - 系统已关闭
+2026-02-07 19:03:28,146 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-07 19:22:13,710 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 19:22:13,714 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 19:42:23,783 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-07 19:42:23,784 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 19:42:23,787 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 19:42:23,787 - src.api.main - INFO - 数据库初始化完成
+2026-02-07 19:42:23,788 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 19:42:23,788 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-07 19:42:23,788 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 19:42:23,788 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-07 19:42:23,788 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 19:42:23,788 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-07 19:42:23,789 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-07 19:42:23,789 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-07 19:42:23,790 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-07 19:42:23,790 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-07 19:42:23,790 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-07 19:42:23,790 - src.api.main - INFO - 任务调度器启动完成
+2026-02-07 19:52:29,060 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-07 19:52:29,061 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-07 19:52:29,061 - src.api.main - INFO - 系统已关闭
+2026-02-07 19:52:29,061 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-07 21:07:39,954 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-07 21:07:39,955 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 21:07:39,958 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 21:07:39,958 - src.api.main - INFO - 数据库初始化完成
+2026-02-07 21:07:39,958 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 21:07:39,959 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-07 21:07:39,959 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 21:07:39,959 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-07 21:07:39,959 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 21:07:39,959 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-07 21:07:39,963 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-07 21:07:39,963 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-07 21:07:39,964 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-07 21:07:39,964 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-07 21:07:39,964 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-07 21:07:39,964 - src.api.main - INFO - 任务调度器启动完成
+2026-02-07 21:08:35,831 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-07 21:08:35,831 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-07 21:08:35,831 - src.api.main - INFO - 系统已关闭
+2026-02-07 21:08:35,831 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-07 21:41:59,579 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-07 21:41:59,580 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 21:41:59,584 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 21:41:59,584 - src.api.main - INFO - 数据库初始化完成
+2026-02-07 21:41:59,584 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 21:41:59,585 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-07 21:41:59,585 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 21:41:59,585 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-07 21:41:59,585 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 21:41:59,585 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-07 21:41:59,586 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-07 21:41:59,587 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-07 21:41:59,587 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-07 21:41:59,587 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-07 21:41:59,587 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-07 21:41:59,587 - src.api.main - INFO - 任务调度器启动完成
+2026-02-07 21:44:14,899 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-07 21:44:14,899 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-07 21:44:14,899 - src.api.main - INFO - 系统已关闭
+2026-02-07 21:44:14,899 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-07 22:35:25,949 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-07 22:35:25,950 - src.data.database - INFO - 数据库表创建成功
+2026-02-07 22:35:25,954 - src.data.database - INFO - 数据库初始化完成
+2026-02-07 22:35:25,954 - src.api.main - INFO - 数据库初始化完成
+2026-02-07 22:35:25,954 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 22:35:25,954 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-07 22:35:25,955 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 22:35:25,955 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-07 22:35:25,955 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-07 22:35:25,955 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-07 22:35:25,956 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-07 22:35:25,957 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-07 22:35:25,957 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-07 22:35:25,957 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-07 22:35:25,957 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-07 22:35:25,957 - src.api.main - INFO - 任务调度器启动完成
+2026-02-07 22:43:27,421 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-07 22:43:27,422 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-07 22:43:27,422 - src.api.main - INFO - 系统已关闭
+2026-02-07 22:43:27,422 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 08:34:39,539 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 08:34:39,541 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 08:34:39,544 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 08:34:39,545 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 08:34:39,545 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 08:34:39,545 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 08:34:39,546 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 08:34:39,546 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 08:34:39,546 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 08:34:39,546 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 08:34:39,547 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 08:34:39,547 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 08:34:39,547 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 08:34:39,547 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 08:34:39,548 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 08:34:39,548 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 08:40:49,960 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 08:40:49,960 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 08:40:49,961 - src.api.main - INFO - 系统已关闭
+2026-02-08 08:40:49,961 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 09:10:24,170 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 09:10:24,171 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 09:10:24,174 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 09:10:24,174 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 09:10:24,174 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 09:10:24,175 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 09:10:24,175 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 09:10:24,175 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 09:10:24,175 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 09:10:24,175 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 09:10:24,177 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 09:10:24,177 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 09:10:24,177 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 09:10:24,177 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 09:10:24,177 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 09:10:24,177 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 09:11:10,750 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 09:11:10,750 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 09:11:10,750 - src.api.main - INFO - 系统已关闭
+2026-02-08 09:11:10,751 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 09:40:04,806 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 09:40:04,807 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 09:40:04,809 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 09:40:04,810 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 09:40:04,810 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 09:40:04,810 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 09:40:04,811 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 09:40:04,811 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 09:40:04,811 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 09:40:04,811 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 09:40:04,812 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 09:40:04,812 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 09:40:04,812 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 09:40:04,813 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 09:40:04,813 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 09:40:04,813 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 09:43:06,707 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 09:43:06,708 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 09:43:06,708 - src.api.main - INFO - 系统已关闭
+2026-02-08 09:43:06,708 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 09:52:50,718 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 09:52:50,719 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 09:52:50,723 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 09:52:50,723 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 09:52:50,724 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 09:52:50,724 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 09:52:50,724 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 09:52:50,724 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 09:52:50,725 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 09:52:50,725 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 09:52:50,726 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 09:52:50,726 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 09:52:50,726 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 09:52:50,726 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 09:52:50,726 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 09:52:50,726 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 09:58:50,087 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 09:58:50,087 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 09:58:50,087 - src.api.main - INFO - 系统已关闭
+2026-02-08 09:58:50,087 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 10:03:09,111 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 10:03:09,113 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 10:03:09,116 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 10:03:09,116 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 10:03:09,116 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 10:03:09,117 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 10:03:09,117 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 10:03:09,117 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 10:03:09,117 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 10:03:09,117 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 10:03:09,118 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 10:03:09,118 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 10:03:09,118 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 10:03:09,118 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 10:03:09,118 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 10:03:09,118 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 10:10:13,509 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 10:10:13,509 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 10:10:13,509 - src.api.main - INFO - 系统已关闭
+2026-02-08 10:10:13,510 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 10:42:23,917 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 10:42:23,918 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 10:42:23,922 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 10:42:23,922 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 10:42:23,922 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 10:42:23,922 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 10:42:23,923 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 10:42:23,923 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 10:42:23,923 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 10:42:23,923 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 10:42:23,925 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 10:42:23,925 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 10:42:23,925 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 10:42:23,925 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 10:42:23,925 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 10:42:23,925 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 10:44:09,685 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 10:44:09,686 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 10:44:09,686 - src.api.main - INFO - 系统已关闭
+2026-02-08 10:44:09,686 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 12:15:13,033 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 12:15:13,035 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 12:15:13,038 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 12:15:13,038 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 12:15:13,039 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 12:15:13,039 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 12:15:13,039 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 12:15:13,039 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 12:15:13,039 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 12:15:13,039 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 12:15:13,041 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 12:15:13,041 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 12:15:13,041 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 12:15:13,041 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 12:15:13,042 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 12:15:13,042 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 12:28:42,821 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 12:28:42,821 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 12:28:42,822 - src.api.main - INFO - 系统已关闭
+2026-02-08 12:28:42,822 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 12:28:59,870 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 12:28:59,871 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 12:28:59,874 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 12:28:59,874 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 12:28:59,875 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 12:28:59,875 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 12:28:59,875 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 12:28:59,876 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 12:28:59,876 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 12:28:59,876 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 12:28:59,877 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 12:28:59,877 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 12:28:59,878 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 12:28:59,878 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 12:28:59,878 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 12:28:59,878 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 12:37:01,550 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 12:37:01,550 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 12:37:01,550 - src.api.main - INFO - 系统已关闭
+2026-02-08 12:37:01,551 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 12:37:15,300 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 12:37:15,301 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 12:37:15,304 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 12:37:15,305 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 12:37:15,305 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 12:37:15,305 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 12:37:15,305 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 12:37:15,306 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 12:37:15,306 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 12:37:15,306 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 12:37:15,307 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 12:37:15,307 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 12:37:15,307 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 12:37:15,307 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 12:37:15,307 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 12:37:15,307 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 12:45:44,583 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 12:45:44,583 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 12:45:44,584 - src.api.main - INFO - 系统已关闭
+2026-02-08 12:45:44,584 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 13:10:12,437 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 13:10:12,438 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 13:10:12,441 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 13:10:12,441 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 13:10:12,441 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:10:12,441 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 13:10:12,441 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:10:12,441 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 13:10:12,441 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:10:12,442 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 13:10:12,443 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 13:10:12,443 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 13:10:12,443 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 13:10:12,443 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 13:10:12,443 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 13:10:12,443 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 13:25:38,909 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 13:25:38,909 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 13:25:38,909 - src.api.main - INFO - 系统已关闭
+2026-02-08 13:25:38,909 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 13:35:34,404 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 13:35:34,406 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 13:35:34,409 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 13:35:34,410 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 13:35:34,410 - src.utils.system_scheduler - INFO - 开始系统初始化...
+2026-02-08 13:35:34,411 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 13:35:34,412 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 13:35:34,412 - src.utils.system_scheduler - INFO - 数据库初始化完成
+2026-02-08 13:35:34,416 - src.utils.system_scheduler - INFO - 系统中已有 12 条推荐记录，跳过初始推荐生成
+2026-02-08 13:35:34,416 - src.api.main - INFO - 系统初始化完成
+2026-02-08 13:35:34,417 - src.utils.system_scheduler - INFO - 启动时检查数据状态...
+2026-02-08 13:35:34,417 - src.utils.system_scheduler - INFO - 2026-02-08 为非交易日，无需生成推荐
+2026-02-08 13:35:34,417 - src.api.main - INFO - 启动时数据检查完成
+2026-02-08 13:35:34,417 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:35:34,418 - apscheduler.scheduler - INFO - Added job "每日推荐生成任务" to job store "default"
+2026-02-08 13:35:34,419 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 13:35:34,419 - src.api.main - INFO - 每日任务调度器已启动，将在每天00:10自动刷新数据
+2026-02-08 13:35:34,419 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:35:34,420 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 13:35:34,420 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:35:34,420 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 13:35:34,420 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:35:34,420 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 13:35:34,421 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 13:35:34,421 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 13:35:34,421 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 13:35:34,421 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 13:35:34,421 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 13:35:34,421 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 13:41:36,618 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 13:41:36,619 - src.api.main - INFO - 每日任务调度器已停止
+2026-02-08 13:41:36,619 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 13:41:36,619 - src.api.main - INFO - 系统已关闭
+2026-02-08 13:41:36,620 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 13:41:36,621 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 13:55:48,783 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 13:55:48,785 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 13:55:48,789 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 13:55:48,789 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 13:55:48,789 - src.utils.system_scheduler - INFO - 开始系统初始化...
+2026-02-08 13:55:48,790 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 13:55:48,790 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 13:55:48,790 - src.utils.system_scheduler - INFO - 数据库初始化完成
+2026-02-08 13:55:48,793 - src.utils.system_scheduler - INFO - 系统中已有 40 条推荐记录，跳过初始推荐生成
+2026-02-08 13:55:48,793 - src.api.main - INFO - 系统初始化完成
+2026-02-08 13:55:48,793 - src.utils.system_scheduler - INFO - 启动时检查数据状态...
+2026-02-08 13:55:48,794 - src.utils.system_scheduler - INFO - 2026-02-08 为非交易日，无需生成推荐
+2026-02-08 13:55:48,794 - src.api.main - INFO - 启动时数据检查完成
+2026-02-08 13:55:48,794 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:55:48,796 - apscheduler.scheduler - INFO - Added job "每日推荐生成任务" to job store "default"
+2026-02-08 13:55:48,796 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 13:55:48,796 - src.api.main - INFO - 每日任务调度器已启动，将在每天00:10自动刷新数据
+2026-02-08 13:55:48,796 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:55:48,796 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 13:55:48,796 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:55:48,796 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 13:55:48,796 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 13:55:48,796 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 13:55:48,797 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 13:55:48,797 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 13:55:48,797 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 13:55:48,797 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 13:55:48,797 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 13:55:48,797 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 14:11:23,680 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 14:11:23,681 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 14:11:23,685 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 14:11:23,686 - src.api.main - INFO - 数据库初始化完成
+2026-02-08 14:11:23,686 - src.utils.system_scheduler - INFO - 开始系统初始化...
+2026-02-08 14:11:23,687 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 14:11:23,687 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 14:11:23,688 - src.utils.system_scheduler - INFO - 数据库初始化完成
+2026-02-08 14:11:23,690 - src.utils.system_scheduler - INFO - 系统中已有 40 条推荐记录，跳过初始推荐生成
+2026-02-08 14:11:23,690 - src.api.main - INFO - 系统初始化完成
+2026-02-08 14:11:23,691 - src.utils.system_scheduler - INFO - 启动时检查数据状态...
+2026-02-08 14:11:23,691 - src.utils.system_scheduler - INFO - 2026-02-08 为非交易日，无需生成推荐
+2026-02-08 14:11:23,691 - src.api.main - INFO - 启动时数据检查完成
+2026-02-08 14:11:23,691 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 14:11:23,692 - apscheduler.scheduler - INFO - Added job "每日推荐生成任务" to job store "default"
+2026-02-08 14:11:23,693 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 14:11:23,693 - src.api.main - INFO - 每日任务调度器已启动，将在每天00:10自动刷新数据
+2026-02-08 14:11:23,693 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 14:11:23,693 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 14:11:23,693 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 14:11:23,693 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 14:11:23,693 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 14:11:23,694 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 14:11:23,694 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 14:11:23,694 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 14:11:23,694 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 14:11:23,694 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 14:11:23,694 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 14:11:23,694 - src.api.main - INFO - 任务调度器启动完成
+2026-02-08 14:11:23,695 - src.api.main - INFO - 正在关闭股票推荐系统...
+2026-02-08 14:11:23,695 - src.api.main - INFO - 每日任务调度器已停止
+2026-02-08 14:11:23,695 - src.utils.scheduler - INFO - 任务调度器已停止
+2026-02-08 14:11:23,695 - src.api.main - INFO - 系统已关闭
+2026-02-08 14:11:23,695 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 14:11:23,696 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-02-08 19:08:44,727 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 19:08:44,727 - src.api.main - INFO - [1/4] 正在初始化数据库...
+2026-02-08 19:08:44,728 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 19:08:44,732 - src.data.database - INFO - 数据库初始化完成
+2026-02-08 19:08:44,732 - src.api.main - INFO - [2/4] 正在初始化系统...
+2026-02-08 19:08:44,732 - src.utils.system_scheduler - INFO - 开始系统初始化（快速模式）...
+2026-02-08 19:08:44,732 - src.utils.system_scheduler - INFO - 正在初始化数据库表结构...
+2026-02-08 19:08:44,733 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 19:08:44,733 - src.utils.system_scheduler - INFO - 数据库表结构初始化完成 (0.00秒)
+2026-02-08 19:08:44,733 - src.utils.system_scheduler - INFO - 正在检查默认策略...
+2026-02-08 19:08:44,736 - src.utils.system_scheduler - INFO - 默认策略已存在: 默认综合策略
+2026-02-08 19:08:44,736 - src.utils.system_scheduler - INFO - 策略检查完成 (0.00秒)
+2026-02-08 19:08:44,741 - src.utils.system_scheduler - INFO - 当前数据状态:
+2026-02-08 19:08:44,741 - src.utils.system_scheduler - INFO -   - 推荐记录: 56 条
+2026-02-08 19:08:44,741 - src.utils.system_scheduler - INFO -   - 策略数量: 5 个
+2026-02-08 19:08:44,741 - src.api.main - INFO - [3/4] 配置每日定时任务...
+2026-02-08 19:08:44,742 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 19:08:44,743 - apscheduler.scheduler - INFO - Added job "每日推荐生成任务" to job store "default"
+2026-02-08 19:08:44,744 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 19:08:44,744 - src.api.main - INFO - 提示: 每日推荐将在 00:10 自动生成
+2026-02-08 19:08:44,744 - src.api.main - INFO - 提示: 如需立即生成推荐，请访问 Web 界面或调用 /recommendations/generate API
+2026-02-08 19:08:44,744 - src.api.main - INFO - [4/4] 正在启动任务调度器...
+2026-02-08 19:08:44,744 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 19:08:44,744 - src.utils.scheduler - INFO - 已添加定时任务: daily_recommendation - 生成并推送每日股票推荐
+2026-02-08 19:08:44,744 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 19:08:44,744 - src.utils.scheduler - INFO - 已添加定时任务: data_update - 更新市场数据
+2026-02-08 19:08:44,745 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-02-08 19:08:44,745 - src.utils.scheduler - INFO - 已添加定时任务: market_check - 检查市场状态和异常
+2026-02-08 19:08:44,745 - apscheduler.scheduler - INFO - Added job "生成并推送每日股票推荐" to job store "default"
+2026-02-08 19:08:44,745 - apscheduler.scheduler - INFO - Added job "更新市场数据" to job store "default"
+2026-02-08 19:08:44,745 - apscheduler.scheduler - INFO - Added job "检查市场状态和异常" to job store "default"
+2026-02-08 19:08:44,745 - apscheduler.scheduler - INFO - Scheduler started
+2026-02-08 19:08:44,745 - src.utils.scheduler - INFO - 任务调度器已启动
+2026-02-08 19:08:44,745 - src.api.main - INFO - ============================================================
+2026-02-08 19:08:44,745 - src.api.main - INFO - ============================================================
+2026-02-08 22:35:48,322 - src.api.main - INFO - 正在启动股票推荐系统...
+2026-02-08 22:35:48,322 - src.api.main - INFO - [1/4] 正在初始化数据库...
+2026-02-08 22:35:48,323 - src.data.database - INFO - 数据库表创建成功
+2026-02-08 22:35:48,327 - src.data.database - INFO - 数据库初始化完成
